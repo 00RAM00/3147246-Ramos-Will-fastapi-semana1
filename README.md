@@ -36,6 +36,9 @@ uvicorn main:app --reload --port 8000
 - **Puerto por defecto**: 8000 (cambiar si hay conflictos)
 - **Estado del bootcamp**: Semana 1 - Configuración inicial
 
+- **¿Qué fue lo más sorprendente de crear tu primera API?**: el novedoso uso de la termional y 
+facilidad de comprencion
+
 ## 🛠️ Troubleshooting Personal
 
 - Si el entorno virtual no se activa: `rm -rf venv-personal && python3 -m venv venv-personal`
@@ -43,3 +46,15 @@ uvicorn main:app --reload --port 8000
 - Si Git no funciona: verificar `git config user.name` y `git config user.email`
 - Si necesitas cambiar el email: usar el email privado de GitHub desde Settings → Emails
 
+# Mi Primera API FastAPI
+
+## ¿Qué hace?
+
+Una API básica creada en el Bootcamp FastAPI Semana 1.
+
+## ¿Cómo ejecutar?
+
+```bash
+pip install -r requirements.txt
+uvicorn main:app --reload
+```
